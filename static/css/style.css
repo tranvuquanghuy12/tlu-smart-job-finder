@@ -1,0 +1,25 @@
+/* TLU Job Recommender Styles */
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+/* 1. Định nghĩa hiệu ứng Marquee (ĐÃ ĐẢO NGƯỢC CHIỀU) */
+@keyframes marquee {
+    /* Bắt đầu ở vị trí 0 (bên trái) */
+    from {
+        transform: translateX(0); 
+    }
+    /* Chạy sang trái (giá trị âm) bằng đúng độ dài nội dung. 
+       Giá trị 300px phải khớp với max-width trong app.js
+    */
+    to {
+        transform: translateX(-300px); 
+    }
+}
+
+/* 2. Áp dụng hiệu ứng Marquee khi hover */
+.hover\:animate-marquee:hover {
+    animation-name: marquee;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
